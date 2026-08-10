@@ -21,6 +21,14 @@ cd ip-route-platform-checks
 powershell -ExecutionPolicy Bypass -File .\scripts\route-check.ps1
 ```
 
+## 字节跳动平台域名与分流规则
+
+已新增[字节跳动旗下平台域名目录](docs/bytedance-platform-domains.md)，首项是[即梦 AI](https://jimeng.jianying.com/ai-tool/home/)，并覆盖豆包、扣子、TRAE、剪映、CapCut、抖音、今日头条、西瓜视频、番茄小说、TikTok、Lemon8、飞书/Lark、火山引擎、BytePlus、PICO 等公开平台及其共享服务域名。仓库同时提供 Shadowrocket rule-set payload 和纯域名清单；静态规则无法保证永久覆盖内部或临时域名，更新前后应检查来源与 diff。
+
+```ini
+RULE-SET,https://raw.githubusercontent.com/DDcat2025/ip-route-platform-checks/main/rules/shadowrocket/bytedance.list,ByteDance
+```
+
 ## 一键检测命令
 
 这组命令适合先确认“当前请求到底从哪里出去”。`ipinfo.io` 和 `ifconfig.me` 用来查看公网出口，Cloudflare Trace 用来查看经过 Cloudflare 的站点看到的 `ip`、`colo`、`loc`、`tls`、`warp` 等字段。短连接成功只能说明基础网络可达，不能等同于长连接、WebSocket、图片生成流式接口一定稳定。
