@@ -1,0 +1,19 @@
+# Manually verified product roots not currently covered by the upstream
+# v2fly/domain-list-community ByteDance include tree.
+#
+# Format: DOMAIN or DOMAIN-SUFFIX, followed by one domain.
+# Keep jimeng.jianying.com first: it is the user's priority entry.
+
+DOMAIN jimeng.jianying.com
+DOMAIN-SUFFIX lemon8-app.com
+DOMAIN-SUFFIX picoxr.com
+DOMAIN-SUFFIX pico-interactive.com
+DOMAIN-SUFFIX picovr.com
+DOMAIN-SUFFIX byteplus.com
+DOMAIN-SUFFIX bytepluscdn.com
+DOMAIN-SUFFIX pangleglobal.com
+DOMAIN-SUFFIX mobilelegends.com
+DOMAIN-SUFFIX moonton.com
+DOMAIN-SUFFIX soundon.global
+DOMAIN-SUFFIX gauthmath.com
+DOMAIN-SUFFIX hypic.com
