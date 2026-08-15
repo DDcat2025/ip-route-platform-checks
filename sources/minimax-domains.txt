@@ -1,0 +1,15 @@
+# MiniMax corporate, products, API, first-party assets
+minimax.io
+minimaxi.com
+minimax.cn
+minimax.chat
+
+# Hailuo AI
+hailuoai.com
+hailuoai.video
+hailuo.ai
+
+# Talkie and Xingye
+talkie-ai.com
+xingyeai.com
+xaminim.com
