@@ -21,6 +21,24 @@ cd ip-route-platform-checks
 powershell -ExecutionPolicy Bypass -File .\scripts\route-check.ps1
 ```
 
+## MiniMax 全产品分流规则
+
+仓库同时提供 MiniMax 全产品域名后缀规则，覆盖 MiniMax Code / Agent / Chat、MiniMax Design / Hub、海螺 AI、MiniMax Audio / Music、Talkie、星野、开放平台及其一方静态资源域名。
+
+- [产品与域名映射](docs/minimax-platform-domains.md)
+- [Shadowrocket / Surge 规则](rules/shadowrocket/minimax.list)
+- [Clash / Mihomo Rule Provider](rules/clash/minimax.yaml)
+- [纯域名后缀清单](rules/domains/minimax.txt)
+- [可维护源清单](sources/minimax-domains.txt)
+
+Shadowrocket 示例：
+
+```ini
+RULE-SET,https://raw.githubusercontent.com/DDcat2025/ip-route-platform-checks/main/rules/shadowrocket/minimax.list,PROXY
+```
+
+主清单只收录 MiniMax 一方或产品专用域名。Google / Apple 登录、应用商店、支付、统计、Discord、飞书等共享第三方域名不会被强制代理，避免影响其他应用。运行 `scripts/update-minimax-rules.sh` 可从维护源重新生成各客户端规则。
+
 ## 一键检测命令
 
 这组命令适合先确认“当前请求到底从哪里出去”。`ipinfo.io` 和 `ifconfig.me` 用来查看公网出口，Cloudflare Trace 用来查看经过 Cloudflare 的站点看到的 `ip`、`colo`、`loc`、`tls`、`warp` 等字段。短连接成功只能说明基础网络可达，不能等同于长连接、WebSocket、图片生成流式接口一定稳定。
