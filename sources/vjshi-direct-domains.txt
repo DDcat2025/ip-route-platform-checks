@@ -1,0 +1,24 @@
+# 光厂（VJshi）直连规则的人工核验源清单。
+#
+# 格式：DOMAIN 或 DOMAIN-SUFFIX，后跟一个域名。
+# DOMAIN-SUFFIX vjshi.com 覆盖主站、API、静态资源、图片、音视频及未来新增的第一方子域。
+
+DOMAIN-SUFFIX vjshi.com
+
+# 光厂专用的第三方客服入口。
+DOMAIN vjshi.soboten.com
+
+# 光厂公开运行时配置中列出的专用阿里云 OSS 上传或预览桶。
+# 只匹配精确桶域名，不扩大到共享的 aliyuncs.com 或区域 OSS 根域。
+DOMAIN original-doc-online.oss-cn-shanghai.aliyuncs.com
+DOMAIN vjshi-data-img-new-dis.oss-cn-shanghai.aliyuncs.com
+DOMAIN vjshi-data-img-new.oss-cn-shanghai.aliyuncs.com
+DOMAIN vjshi-data-online-upload.oss-cn-shanghai.aliyuncs.com
+DOMAIN vjshi-data-to-user-prod.oss-cn-shanghai.aliyuncs.com
+DOMAIN vjshi-music-preview.oss-cn-shanghai.aliyuncs.com
+DOMAIN vjshi-musics-from-provider.oss-cn-shanghai.aliyuncs.com
+DOMAIN vjshi-personal-picture-online.oss-cn-hangzhou.aliyuncs.com
+DOMAIN vjshi-photos-from-provider-prod.oss-cn-shanghai.aliyuncs.com
+DOMAIN vjshi-photos-preview-not-enabled-prod.oss-cn-shanghai.aliyuncs.com
+DOMAIN vjstudio-case-preview-uploadable-prod.oss-cn-shanghai.aliyuncs.com
+DOMAIN vjstudio-case-upload-prod.oss-cn-shanghai.aliyuncs.com

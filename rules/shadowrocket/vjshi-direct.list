@@ -1,0 +1,18 @@
+# NAME: VJshi Direct
+# FORMAT: Shadowrocket remote rule-set payload
+# POLICY: assign DIRECT when importing this rule-set
+# SOURCE: sources/vjshi-direct-domains.txt
+DOMAIN-SUFFIX,vjshi.com
+DOMAIN,original-doc-online.oss-cn-shanghai.aliyuncs.com
+DOMAIN,vjshi-data-img-new-dis.oss-cn-shanghai.aliyuncs.com
+DOMAIN,vjshi-data-img-new.oss-cn-shanghai.aliyuncs.com
+DOMAIN,vjshi-data-online-upload.oss-cn-shanghai.aliyuncs.com
+DOMAIN,vjshi-data-to-user-prod.oss-cn-shanghai.aliyuncs.com
+DOMAIN,vjshi-music-preview.oss-cn-shanghai.aliyuncs.com
+DOMAIN,vjshi-musics-from-provider.oss-cn-shanghai.aliyuncs.com
+DOMAIN,vjshi-personal-picture-online.oss-cn-hangzhou.aliyuncs.com
+DOMAIN,vjshi-photos-from-provider-prod.oss-cn-shanghai.aliyuncs.com
+DOMAIN,vjshi-photos-preview-not-enabled-prod.oss-cn-shanghai.aliyuncs.com
+DOMAIN,vjshi.soboten.com
+DOMAIN,vjstudio-case-preview-uploadable-prod.oss-cn-shanghai.aliyuncs.com
+DOMAIN,vjstudio-case-upload-prod.oss-cn-shanghai.aliyuncs.com

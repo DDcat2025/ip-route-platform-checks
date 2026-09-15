@@ -21,6 +21,15 @@ cd ip-route-platform-checks
 powershell -ExecutionPolicy Bypass -File .\scripts\route-check.ps1
 ```
 
+## 平台分流规则
+
+- [光厂（VJshi）全平台直连规则](docs/vjshi-platform-domains.md)
+  - Shadowrocket：[`rules/shadowrocket/vjshi-direct.list`](rules/shadowrocket/vjshi-direct.list)
+  - Mihomo / Clash.Meta：[`rules/mihomo/vjshi-direct.yaml`](rules/mihomo/vjshi-direct.yaml)
+  - 纯域名清单：[`rules/domains/vjshi-direct.txt`](rules/domains/vjshi-direct.txt)
+
+光厂规则以 `DOMAIN-SUFFIX,vjshi.com` 覆盖全部第一方子域，并只对平台专用的第三方客服、对象存储端点增加精确匹配，避免把整段共享 CDN 或云服务误设为直连。具体导入方式、规则优先级和覆盖边界见上方文档。
+
 ## 一键检测命令
 
 这组命令适合先确认“当前请求到底从哪里出去”。`ipinfo.io` 和 `ifconfig.me` 用来查看公网出口，Cloudflare Trace 用来查看经过 Cloudflare 的站点看到的 `ip`、`colo`、`loc`、`tls`、`warp` 等字段。短连接成功只能说明基础网络可达，不能等同于长连接、WebSocket、图片生成流式接口一定稳定。

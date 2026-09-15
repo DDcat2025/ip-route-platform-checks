@@ -1,0 +1,14 @@
+vjshi.com
+original-doc-online.oss-cn-shanghai.aliyuncs.com
+vjshi-data-img-new-dis.oss-cn-shanghai.aliyuncs.com
+vjshi-data-img-new.oss-cn-shanghai.aliyuncs.com
+vjshi-data-online-upload.oss-cn-shanghai.aliyuncs.com
+vjshi-data-to-user-prod.oss-cn-shanghai.aliyuncs.com
+vjshi-music-preview.oss-cn-shanghai.aliyuncs.com
+vjshi-musics-from-provider.oss-cn-shanghai.aliyuncs.com
+vjshi-personal-picture-online.oss-cn-hangzhou.aliyuncs.com
+vjshi-photos-from-provider-prod.oss-cn-shanghai.aliyuncs.com
+vjshi-photos-preview-not-enabled-prod.oss-cn-shanghai.aliyuncs.com
+vjshi.soboten.com
+vjstudio-case-preview-uploadable-prod.oss-cn-shanghai.aliyuncs.com
+vjstudio-case-upload-prod.oss-cn-shanghai.aliyuncs.com

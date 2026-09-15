@@ -1,0 +1,39 @@
+name: Validate VJshi direct rules
+
+on:
+  push:
+    paths:
+      - "sources/vjshi-direct-domains.txt"
+      - "rules/domains/vjshi-direct.txt"
+      - "rules/mihomo/vjshi-direct.yaml"
+      - "rules/shadowrocket/vjshi-direct.list"
+      - "scripts/build-vjshi-rules.py"
+      - "scripts/check-vjshi-routes.py"
+      - ".github/workflows/validate-vjshi-rules.yml"
+  pull_request:
+    paths:
+      - "sources/vjshi-direct-domains.txt"
+      - "rules/domains/vjshi-direct.txt"
+      - "rules/mihomo/vjshi-direct.yaml"
+      - "rules/shadowrocket/vjshi-direct.list"
+      - "scripts/build-vjshi-rules.py"
+      - "scripts/check-vjshi-routes.py"
+      - ".github/workflows/validate-vjshi-rules.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate rule files
+        run: python3 scripts/build-vjshi-rules.py
+      - name: Verify generated files are current
+        run: git diff --exit-code
+      - name: Validate route behavior
+        run: python3 scripts/check-vjshi-routes.py
